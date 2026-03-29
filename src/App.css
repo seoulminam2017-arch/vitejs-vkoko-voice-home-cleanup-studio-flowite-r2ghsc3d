@@ -1,0 +1,21 @@
+import { BrowserRouter, Routes, Route } from 'react-router-dom'
+
+export default function App() {
+  return (
+    <BrowserRouter>
+      <div style={{
+        background: '#080810',
+        color: '#e8e8f0',
+        height: '100vh',
+        maxWidth: '480px',
+        margin: '0 auto',
+        display: 'flex',
+        alignItems: 'center',
+        justifyContent: 'center',
+        fontFamily: 'sans-serif'
+      }}>
+        <h1 style={{ color: '#4361ff' }}>🎤 KOKO VOICE</h1>
+      </div>
+    </BrowserRouter>
+  )
+}
